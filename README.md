@@ -47,7 +47,7 @@ The analysis provides insights that help organizations improve product engagemen
 
 📷 Dashboard Preview
 Example:
-Dashboard Preview: - (
+Dashboard Preview: - (https://github.com/harshop7/Product-Funnel-Cohort-Retention-Analytics-System/blob/main/snapshot%20of%20dashbaord.png)
 
 🚀 Future Improvements
 - Add Cohort Retention Heatmap visualization for deeper retention analysis
