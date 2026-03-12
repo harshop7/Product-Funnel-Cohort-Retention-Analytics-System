@@ -1,4 +1,4 @@
-# Product-Funnel-Cohort-Retention-Analytics-SysteM
+# Product-Funnel-Cohort-Retention-Analytics-System
 
 📌 Project Overview
 The Product Funnel, Cohort & Retention Analytics Dashboard is a data analytics project designed to analyze user behavior across different stages of a product lifecycle. The dashboard helps identify user conversion patterns, engagement trends, and retention behavior by analyzing event-level data using SQL and visualizing insights in Power BI.
